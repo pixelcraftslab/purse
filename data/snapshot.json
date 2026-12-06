@@ -1,0 +1,106 @@
+{
+  "fetchedAt": "2026-12-06T09:52:04Z",
+  "note": "Saved CoinGecko keyless onchain token response plus /exchange_rates. Shown only when a live call is unavailable. Figures are labeled as a snapshot in the app.",
+  "ratesBtc": {
+    "usd": 44166.147,
+    "eur": 40785.052,
+    "gbp": 33930.908,
+    "jpy": 7098606.884,
+    "cad": 62894.802,
+    "aud": 67081.046,
+    "sgd": 57208.411,
+    "php": 2829261.342
+  },
+  "coins": [
+    {
+      "mint": "So11111111111111111111111111111111111111112",
+      "symbol": "SOL",
+      "name": "Wrapped SOL",
+      "decimals": 9,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+      "priceUsd": 59.0229398012,
+      "totalReserveUsd": 16046637949.361345,
+      "volume24hUsd": 2110956232.99843,
+      "pool": {
+        "address": "HWwd82pM8UbLybbBMfCnBKJNikThREAF8nHTh9Jp9g8c",
+        "name": "MONERO / SOL",
+        "dex": "raydium-clmm",
+        "reserveUsd": 1880168516.4089,
+        "volume24hUsd": 3748091.22756919,
+        "priceChange24hPct": 3.18
+      }
+    },
+    {
+      "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "name": "USD Coin",
+      "decimals": 6,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+      "priceUsd": 1.0000135375,
+      "totalReserveUsd": 298517676.57776093,
+      "volume24hUsd": 743392979.253001,
+      "pool": {
+        "address": "j7JnbW4cAeNbNA2tkqb3QGS6ZQrsDKmS7H3NCdsxzi8",
+        "name": "ACR / USDC",
+        "dex": "raydium-clmm",
+        "reserveUsd": 2761906845.5503,
+        "volume24hUsd": 2898551.8971345,
+        "priceChange24hPct": 0.0
+      }
+    },
+    {
+      "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "symbol": "JUP",
+      "name": "Jupiter",
+      "decimals": 6,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/34188/large/jup.png?1704266489",
+      "priceUsd": 0.195436504,
+      "totalReserveUsd": 3153874.118967687,
+      "volume24hUsd": 5971616.45603229,
+      "pool": {
+        "address": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
+        "name": "JUP / SOL",
+        "dex": "meteora",
+        "reserveUsd": 1351984.0168,
+        "volume24hUsd": 1872649.72966149,
+        "priceChange24hPct": 3.781
+      }
+    },
+    {
+      "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "symbol": "Bonk",
+      "name": "Bonk",
+      "decimals": 5,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/28600/large/bonk.jpg?1696527587",
+      "priceUsd": 1.766030892e-06,
+      "totalReserveUsd": 1280523.7120142032,
+      "volume24hUsd": 676873.096481215,
+      "pool": {
+        "address": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+        "name": "Bonk / SOL",
+        "dex": "orca",
+        "reserveUsd": 175617.4724,
+        "volume24hUsd": 289664.8620015,
+        "priceChange24hPct": 1.071
+      }
+    },
+    {
+      "mint": "yqgQDPAS4R9bHZ99zjHiAyihEGy673eooZgApLppump",
+      "symbol": "Sauce",
+      "name": "Solantra",
+      "decimals": 6,
+      "imageUrl": "https://assets.geckoterminal.com/bpg4vrxm8tw8ak0e3zmrzhzla9m1",
+      "priceUsd": 2.641372643e-07,
+      "totalReserveUsd": null,
+      "volume24hUsd": null,
+      "pool": {
+        "address": "G8N8uSS145ygSqWdVqxk6KKoXGZGfau7QQuC7bDrkWBk",
+        "name": "Sauce / SOL",
+        "dex": "pump-fun",
+        "reserveUsd": 211.0832,
+        "volume24hUsd": 25.6536658866,
+        "priceChange24hPct": -84.093
+      }
+    }
+  ]
+}
