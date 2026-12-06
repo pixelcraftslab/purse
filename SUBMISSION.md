@@ -10,9 +10,9 @@ https://purse-drab.vercel.app
 
 The sample purse loads with no wallet and no API key. The plan says the figures are the saved CoinGecko snapshot.
 
-## Payout wallet (Solana)
+## Payout wallet (Solana, USDC)
 
-8bYTZuM74qM8vSxZughmeftQVUh2UJ3wStv9KtHRneD9
+7kddoePrfJ1qGqUnbLt5nL61uwwB8V8sbo8d7Yn7fPWb
 
 Team name: Pixelcraft.
 
