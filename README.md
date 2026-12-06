@@ -15,6 +15,8 @@ Built by Pixelcraft for the Long Tail consumer track. New project, started for t
 You do not need an API key, a wallet, or funds. The sample purse uses a saved CoinGecko snapshot, and the app says so on the plan.
 
 ```bash
+git clone https://github.com/pixelcraftslab/purse.git
+cd purse
 npm install
 npm test
 npm run dev
@@ -121,6 +123,6 @@ Purse does not swap, send, or hold funds. Pool depth is a guide, not a guarantee
 
 ## Project
 
-Pixelcraft · GitHub `pixelcraftslab`
+Pixelcraft · [pixelcraftslab/purse](https://github.com/pixelcraftslab/purse)
 
 Demo script: [DEMO.md](DEMO.md). Submission text: [SUBMISSION.md](SUBMISSION.md). Why this idea: [NOTES.md](NOTES.md).
