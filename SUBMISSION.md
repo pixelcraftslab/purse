@@ -1,8 +1,20 @@
 # Submission text
 
-Paste these into the Long Tail consumer listing on Superteam Earn. The questions below are the form's fields, in order, from the listing payload. Links are placeholders. Replace them after the repo is public, the app is deployed, and the video is up. Do not submit with the placeholders still in.
+Paste these into the Long Tail consumer listing on Superteam Earn. The questions below are the form's fields, in order. The repo, live app, and payout wallet are filled. The video URL is still empty: record from [DEMO.md](DEMO.md) and paste a public link before you submit. Do not submit while that video line is blank.
 
-The listing also asks for a live app or demo link in "What to submit", even though that box is not one of the seven form questions. Put it in the README (already there once you replace nothing — add the URL at the top of the README) and in the video description. If the submit screen has an extra URL box, use the live app URL.
+The listing also asks for a live app or demo link in "What to submit", even though that box is not one of the seven form questions. It is at the top of the README and below. If the submit screen has an extra URL box, use the live app URL. The video description should use the same URL.
+
+## Live app
+
+https://purse-drab.vercel.app
+
+The sample purse loads with no wallet and no API key. The plan says the figures are the saved CoinGecko snapshot.
+
+## Payout wallet (Solana)
+
+8bYTZuM74qM8vSxZughmeftQVUh2UJ3wStv9KtHRneD9
+
+Team name: Pixelcraft.
 
 ## 1. Public GitHub repository
 
@@ -10,9 +22,9 @@ https://github.com/pixelcraftslab/purse
 
 ## 2. Demo video, up to 3 minutes (YouTube, Loom or X), viewable by anyone with the link
 
-https://www.youtube.com/watch?v=REPLACE_WITH_VIDEO_ID
+Record this before submit. Anyone with the link must be able to watch it. No login.
 
-The script is [DEMO.md](DEMO.md). About two minutes, under the three-minute cap. Anyone with the link must be able to watch it. No login.
+The script is [DEMO.md](DEMO.md). Two minutes and fifteen seconds, under the three-minute cap, against the live URL, sample purse only.
 
 ## 3. Project name and one-line pitch
 
@@ -28,9 +40,9 @@ The coins are Solana. Purse reads a wallet over public JSON-RPC: native SOL via 
 
 ## 6. Team members' X handles
 
-@pixelcraftslab
+Pixelcraft — @pixelcraftslab
 
-Replace this if the account that will post uses a different handle. Do not add anyone else's name.
+Do not add anyone else's name.
 
 ## 7. Any feedback on building with Coingecko API?
 
@@ -40,23 +52,22 @@ The Demo-tier onchain token endpoint with `include=top_pools` was enough to ship
 
 ## Social post
 
-Do not post this for me. The track asks builders to share progress and tag both accounts. Post it from the X account in field 6, with the demo link filled in.
+Ready to paste from @pixelcraftslab. Under 280 characters. It includes the live app, the repo, @coingecko_api, and @superteam.
 
 ```
 Purse tells you which Solana coins can actually pay for dinner, and which only look valuable because the pool is thin.
 
-On paper, about $200. Spendable without moving the price, about $100. The long-tail coin stays in the purse.
+Pixelcraft. @coingecko_api @superteam
 
-Built for Long Tail. Data provided by @coingecko_api. On Solana, with @superteam.
-
-https://REPLACE_WITH_LIVE_APP
+https://purse-drab.vercel.app
+https://github.com/pixelcraftslab/purse
 ```
 
 ## Before you press submit
 
 - Repo is public and the default branch contains this app, the README, `.env.example`, and the screenshots.
 - No API key anywhere in the git history.
-- Live app URL loads the sample purse with no key.
-- Video is public, under three minutes, and follows DEMO.md.
-- X post is up if you want the "build in public" step the listing asks for. The form does not have a field for the post URL.
+- Live app URL loads the sample purse with no key: https://purse-drab.vercel.app
+- Video is public, under three minutes, and follows DEMO.md. Paste that link into field 2 first.
+- X post is up if you want the "build in public" step the listing asks for. The form does not have a field for the post URL. The text above is final.
 - Claim the complimentary Analyst key only through the access form if you still want it. That form is separate from this submission, and the deadline on the listing for access was 12 Dec 2026, 23:59 UTC.

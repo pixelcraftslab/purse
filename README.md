@@ -2,6 +2,8 @@
 
 Which of your Solana coins can actually pay for this?
 
+Live demo: https://purse-drab.vercel.app
+
 Purse is a mobile-first web app for people who hold SOL, a dollar token, and a pile of long-tail coins, and still have to pay for dinner. You name the expense in ordinary money. Purse reads the coins, asks CoinGecko what each pool can absorb, and answers in one sentence: use these, keep these, leave that thin one alone.
 
 A balance can say $200 and only $100 of it can be sold without becoming the market. That gap is the product.
